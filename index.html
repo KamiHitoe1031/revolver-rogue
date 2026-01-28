@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>リボルバーローグ</title>
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3.80.0/dist/phaser.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #1a1a2e;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow: hidden;
+            font-family: Arial, sans-serif;
+        }
+
+        #game-container {
+            max-width: 100vw;
+            max-height: 100vh;
+        }
+
+        /* ローディング画面用 */
+        #loading {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: #1a1a2e;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+        }
+
+        #loading.hidden {
+            display: none;
+        }
+
+        .loading-text {
+            color: #ffffff;
+            font-size: 24px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="loading">
+        <span class="loading-text">Loading...</span>
+    </div>
+    <div id="game-container"></div>
+
+    <!-- 定数・ユーティリティ -->
+    <script src="js/constants.js"></script>
+    <script src="js/utils/AssetKeys.js"></script>
+    <script src="js/utils/Helpers.js"></script>
+
+    <!-- クラス -->
+    <script src="js/classes/Ability.js"></script>
+    <script src="js/classes/Skill.js"></script>
+    <script src="js/classes/Character.js"></script>
+    <script src="js/classes/BattleManager.js"></script>
+    <script src="js/classes/RevolverAnimation.js"></script>
+    <script src="js/classes/GachaManager.js"></script>
+    <script src="js/classes/EnemyGenerator.js"></script>
+    <script src="js/classes/DamageCalculator.js"></script>
+
+    <!-- シーン -->
+    <script src="js/scenes/BootScene.js"></script>
+    <script src="js/scenes/PreloadScene.js"></script>
+    <script src="js/scenes/TitleScene.js"></script>
+    <script src="js/scenes/GachaScene.js"></script>
+    <script src="js/scenes/PartySelectScene.js"></script>
+    <script src="js/scenes/AbilitySetScene.js"></script>
+    <script src="js/scenes/BattleScene.js"></script>
+    <script src="js/scenes/RewardScene.js"></script>
+    <script src="js/scenes/SkillEditScene.js"></script>
+    <script src="js/scenes/ResultScene.js"></script>
+    <script src="js/scenes/GameOverScene.js"></script>
+
+    <!-- メイン -->
+    <script src="js/main.js"></script>
+
+    <script>
+        // ゲーム開始時にローディング表示を非表示
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                document.getElementById('loading').classList.add('hidden');
+            }, 500);
+        });
+    </script>
+</body>
+
+</html>

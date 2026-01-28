@@ -1,0 +1,41 @@
+{
+  "game": {
+    "title": "リボルバーローグ",
+    "version": "1.0.0",
+    "screenWidth": 800,
+    "screenHeight": 600
+  },
+  "gacha": {
+    "pullCount": 10,
+    "characterRatio": 0.7,
+    "rarityRates": {
+      "R": 0.70,
+      "SR": 0.25,
+      "SSR": 0.05
+    }
+  },
+  "battle": {
+    "skillSlotCount": 5,
+    "abilitySlotCount": 3,
+    "partySize": 5,
+    "baseCritRate": 0.1,
+    "baseCritDamage": 1.5,
+    "damageVariance": 0.1
+  },
+  "skill": {
+    "maxLevel": 5,
+    "upgradeCosts": [0, 3, 5, 8, 12],
+    "levelMultipliers": [1.0, 1.2, 1.5, 1.8, 2.2]
+  },
+  "element": {
+    "advantageMultiplier": 1.25,
+    "disadvantageMultiplier": 0.75
+  },
+  "statusEffects": {
+    "bind": { "duration": 2 },
+    "paralysis": { "cureChance": 0.5 },
+    "heal_block": { "duration": 3, "healReduction": 0.25 },
+    "confusion": { "duration": 2, "allyTargetChance": 0.5 },
+    "poison": { "duration": 4, "damagePercent": 0.125 }
+  }
+}

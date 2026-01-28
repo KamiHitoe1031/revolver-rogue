@@ -1,0 +1,152 @@
+{
+  "abilities": [
+    {
+      "id": "ab_atk_up_s",
+      "name": "攻撃力強化・小",
+      "description": "攻撃力+10%",
+      "rarity": "R",
+      "type": "stat_buff",
+      "stat": "atk",
+      "value": 0.1,
+      "iconKey": "icon_ab_atk"
+    },
+    {
+      "id": "ab_atk_up_m",
+      "name": "攻撃力強化・中",
+      "description": "攻撃力+20%",
+      "rarity": "SR",
+      "type": "stat_buff",
+      "stat": "atk",
+      "value": 0.2,
+      "iconKey": "icon_ab_atk"
+    },
+    {
+      "id": "ab_atk_up_l",
+      "name": "攻撃力強化・大",
+      "description": "攻撃力+30%",
+      "rarity": "SSR",
+      "type": "stat_buff",
+      "stat": "atk",
+      "value": 0.3,
+      "iconKey": "icon_ab_atk"
+    },
+    {
+      "id": "ab_hp_up_s",
+      "name": "HP強化・小",
+      "description": "最大HP+15%",
+      "rarity": "R",
+      "type": "stat_buff",
+      "stat": "hp",
+      "value": 0.15,
+      "iconKey": "icon_ab_hp"
+    },
+    {
+      "id": "ab_hp_up_m",
+      "name": "HP強化・中",
+      "description": "最大HP+25%",
+      "rarity": "SR",
+      "type": "stat_buff",
+      "stat": "hp",
+      "value": 0.25,
+      "iconKey": "icon_ab_hp"
+    },
+    {
+      "id": "ab_def_up_s",
+      "name": "防御力強化・小",
+      "description": "防御力+15%",
+      "rarity": "R",
+      "type": "stat_buff",
+      "stat": "def",
+      "value": 0.15,
+      "iconKey": "icon_ab_def"
+    },
+    {
+      "id": "ab_def_up_m",
+      "name": "防御力強化・中",
+      "description": "防御力+25%",
+      "rarity": "SR",
+      "type": "stat_buff",
+      "stat": "def",
+      "value": 0.25,
+      "iconKey": "icon_ab_def"
+    },
+    {
+      "id": "ab_spd_up_s",
+      "name": "速度強化・小",
+      "description": "速度+10%",
+      "rarity": "R",
+      "type": "stat_buff",
+      "stat": "spd",
+      "value": 0.1,
+      "iconKey": "icon_ab_spd"
+    },
+    {
+      "id": "ab_spd_up_m",
+      "name": "速度強化・中",
+      "description": "速度+20%",
+      "rarity": "SR",
+      "type": "stat_buff",
+      "stat": "spd",
+      "value": 0.2,
+      "iconKey": "icon_ab_spd"
+    },
+    {
+      "id": "ab_crit_rate",
+      "name": "会心の眼",
+      "description": "クリティカル率+10%",
+      "rarity": "SR",
+      "type": "crit_boost",
+      "stat": "rate",
+      "value": 0.1,
+      "iconKey": "icon_ab_crit"
+    },
+    {
+      "id": "ab_crit_damage",
+      "name": "会心の極意",
+      "description": "クリティカルダメージ+30%",
+      "rarity": "SR",
+      "type": "crit_boost",
+      "stat": "damage",
+      "value": 0.3,
+      "iconKey": "icon_ab_crit"
+    },
+    {
+      "id": "ab_poison_resist",
+      "name": "毒耐性",
+      "description": "猛毒耐性+50%",
+      "rarity": "SR",
+      "type": "status_resist",
+      "statusType": "poison",
+      "value": 0.5,
+      "iconKey": "icon_ab_resist"
+    },
+    {
+      "id": "ab_paralysis_resist",
+      "name": "麻痺耐性",
+      "description": "麻痺耐性+50%",
+      "rarity": "SR",
+      "type": "status_resist",
+      "statusType": "paralysis",
+      "value": 0.5,
+      "iconKey": "icon_ab_resist"
+    },
+    {
+      "id": "ab_heal_boost_s",
+      "name": "回復強化・小",
+      "description": "回復量+15%",
+      "rarity": "R",
+      "type": "heal_boost",
+      "value": 0.15,
+      "iconKey": "icon_ab_heal"
+    },
+    {
+      "id": "ab_heal_boost_m",
+      "name": "回復強化・中",
+      "description": "回復量+25%",
+      "rarity": "SR",
+      "type": "heal_boost",
+      "value": 0.25,
+      "iconKey": "icon_ab_heal"
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "skills": [
+    {
+      "id": "skill_fire_slash",
+      "name": "炎斬撃",
+      "type": "attack_single",
+      "element": "fire",
+      "power": 150,
+      "rarity": "SR",
+      "iconKey": "icon_skill_fire_slash",
+      "description": "敵単体に炎属性の150%ダメージ"
+    },
+    {
+      "id": "skill_fire_burst",
+      "name": "炎爆発",
+      "type": "attack_all",
+      "element": "fire",
+      "power": 90,
+      "rarity": "SSR",
+      "iconKey": "icon_skill_fire_burst",
+      "description": "敵全体に炎属性の90%ダメージ"
+    },
+    {
+      "id": "skill_ice_lance",
+      "name": "氷槍",
+      "type": "attack_single",
+      "element": "water",
+      "power": 160,
+      "rarity": "SR",
+      "iconKey": "icon_skill_ice_lance",
+      "description": "敵単体に水属性の160%ダメージ"
+    },
+    {
+      "id": "skill_blizzard",
+      "name": "吹雪",
+      "type": "attack_all",
+      "element": "water",
+      "power": 85,
+      "rarity": "SSR",
+      "iconKey": "icon_skill_blizzard",
+      "description": "敵全体に水属性の85%ダメージ"
+    },
+    {
+      "id": "skill_vine_whip",
+      "name": "蔦鞭",
+      "type": "attack_single",
+      "element": "wood",
+      "power": 140,
+      "rarity": "R",
+      "iconKey": "icon_skill_vine",
+      "description": "敵単体に木属性の140%ダメージ、20%で束縛付与",
+      "statusEffect": { "type": "bind", "chance": 0.2, "duration": 2 }
+    },
+    {
+      "id": "skill_holy_light",
+      "name": "聖光",
+      "type": "attack_single",
+      "element": "light",
+      "power": 155,
+      "rarity": "SR",
+      "iconKey": "icon_skill_holy",
+      "description": "敵単体に光属性の155%ダメージ"
+    },
+    {
+      "id": "skill_dark_claw",
+      "name": "闇爪",
+      "type": "attack_single",
+      "element": "dark",
+      "power": 170,
+      "rarity": "SR",
+      "iconKey": "icon_skill_dark_claw",
+      "description": "敵単体に闇属性の170%ダメージ"
+    },
+    {
+      "id": "skill_heal",
+      "name": "回復",
+      "type": "heal_single",
+      "element": "light",
+      "power": 120,
+      "rarity": "R",
+      "iconKey": "icon_skill_heal",
+      "description": "味方単体のHPを攻撃力×120%回復"
+    },
+    {
+      "id": "skill_mass_heal",
+      "name": "全体回復",
+      "type": "heal_all",
+      "element": "light",
+      "power": 70,
+      "rarity": "SSR",
+      "iconKey": "icon_skill_mass_heal",
+      "description": "味方全体のHPを攻撃力×70%回復"
+    },
+    {
+      "id": "skill_poison_fang",
+      "name": "毒牙",
+      "type": "attack_single",
+      "element": "wood",
+      "power": 110,
+      "rarity": "SR",
+      "iconKey": "icon_skill_poison",
+      "description": "敵単体に木属性の110%ダメージ、30%で猛毒付与",
+      "statusEffect": { "type": "poison", "chance": 0.3, "duration": 4 }
+    },
+    {
+      "id": "skill_paralyze_strike",
+      "name": "痺れ撃ち",
+      "type": "attack_single",
+      "element": "light",
+      "power": 100,
+      "rarity": "SR",
+      "iconKey": "icon_skill_paralyze",
+      "description": "敵単体に光属性の100%ダメージ、25%で麻痺付与",
+      "statusEffect": { "type": "paralysis", "chance": 0.25, "duration": 1 }
+    },
+    {
+      "id": "skill_confuse_mist",
+      "name": "惑いの霧",
+      "type": "status",
+      "element": "dark",
+      "power": 0,
+      "rarity": "SSR",
+      "iconKey": "icon_skill_confuse",
+      "description": "敵単体に40%で混乱付与",
+      "statusEffect": { "type": "confusion", "chance": 0.4, "duration": 2 }
+    },
+    {
+      "id": "skill_heal_block",
+      "name": "呪封印",
+      "type": "status",
+      "element": "dark",
+      "power": 0,
+      "rarity": "SR",
+      "iconKey": "icon_skill_curse",
+      "description": "敵単体に50%で回復阻害付与",
+      "statusEffect": { "type": "heal_block", "chance": 0.5, "duration": 3 }
+    },
+    {
+      "id": "skill_power_strike",
+      "name": "渾身の一撃",
+      "type": "attack_single",
+      "element": "none",
+      "power": 200,
+      "rarity": "SSR",
+      "iconKey": "icon_skill_power",
+      "description": "敵単体に無属性の200%ダメージ"
+    },
+    {
+      "id": "skill_quick_slash",
+      "name": "疾風斬",
+      "type": "attack_single",
+      "element": "none",
+      "power": 120,
+      "rarity": "R",
+      "iconKey": "icon_skill_quick",
+      "description": "敵単体に無属性の120%ダメージ"
+    },
+    {
+      "id": "skill_forest_storm",
+      "name": "森嵐",
+      "type": "attack_all",
+      "element": "wood",
+      "power": 80,
+      "rarity": "SR",
+      "iconKey": "icon_skill_forest_storm",
+      "description": "敵全体に木属性の80%ダメージ"
+    },
+    {
+      "id": "skill_dark_wave",
+      "name": "闇波動",
+      "type": "attack_all",
+      "element": "dark",
+      "power": 75,
+      "rarity": "SR",
+      "iconKey": "icon_skill_dark_wave",
+      "description": "敵全体に闇属性の75%ダメージ"
+    },
+    {
+      "id": "skill_light_blast",
+      "name": "聖光爆",
+      "type": "attack_all",
+      "element": "light",
+      "power": 80,
+      "rarity": "SR",
+      "iconKey": "icon_skill_light_blast",
+      "description": "敵全体に光属性の80%ダメージ"
+    }
+  ]
+}

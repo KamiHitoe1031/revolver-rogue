@@ -1,0 +1,242 @@
+{
+  "characters": [
+    {
+      "id": "char_fire_warrior",
+      "name": "炎戦士",
+      "rarity": "SSR",
+      "element": "fire",
+      "hp": 130,
+      "atk": 45,
+      "def": 22,
+      "spd": 14,
+      "spriteKey": "char_fire_warrior",
+      "innateAbility": {
+        "id": "ab_fire_boost",
+        "name": "炎の加護",
+        "description": "火属性ダメージ+30%",
+        "type": "element_boost",
+        "element": "fire",
+        "value": 0.3,
+        "iconKey": "icon_ab_fire"
+      }
+    },
+    {
+      "id": "char_water_mage",
+      "name": "水魔道士",
+      "rarity": "SR",
+      "element": "water",
+      "hp": 85,
+      "atk": 52,
+      "def": 12,
+      "spd": 16,
+      "spriteKey": "char_water_mage",
+      "innateAbility": {
+        "id": "ab_water_boost",
+        "name": "水の加護",
+        "description": "水属性ダメージ+25%",
+        "type": "element_boost",
+        "element": "water",
+        "value": 0.25,
+        "iconKey": "icon_ab_water"
+      }
+    },
+    {
+      "id": "char_wood_archer",
+      "name": "森の狩人",
+      "rarity": "SR",
+      "element": "wood",
+      "hp": 90,
+      "atk": 48,
+      "def": 15,
+      "spd": 20,
+      "spriteKey": "char_wood_archer",
+      "innateAbility": {
+        "id": "ab_crit_rate",
+        "name": "狙撃の心得",
+        "description": "クリティカル率+15%",
+        "type": "crit_boost",
+        "stat": "rate",
+        "value": 0.15,
+        "iconKey": "icon_ab_crit"
+      }
+    },
+    {
+      "id": "char_light_priest",
+      "name": "光の司祭",
+      "rarity": "SSR",
+      "element": "light",
+      "hp": 110,
+      "atk": 30,
+      "def": 18,
+      "spd": 17,
+      "spriteKey": "char_light_priest",
+      "innateAbility": {
+        "id": "ab_heal_boost",
+        "name": "癒しの祈り",
+        "description": "回復量+35%",
+        "type": "heal_boost",
+        "value": 0.35,
+        "iconKey": "icon_ab_heal"
+      }
+    },
+    {
+      "id": "char_dark_assassin",
+      "name": "闇の暗殺者",
+      "rarity": "SR",
+      "element": "dark",
+      "hp": 75,
+      "atk": 55,
+      "def": 10,
+      "spd": 24,
+      "spriteKey": "char_dark_assassin",
+      "innateAbility": {
+        "id": "ab_crit_damage",
+        "name": "急所狙い",
+        "description": "クリティカルダメージ+50%",
+        "type": "crit_boost",
+        "stat": "damage",
+        "value": 0.5,
+        "iconKey": "icon_ab_crit"
+      }
+    },
+    {
+      "id": "char_knight",
+      "name": "重騎士",
+      "rarity": "R",
+      "element": "none",
+      "hp": 140,
+      "atk": 32,
+      "def": 28,
+      "spd": 8,
+      "spriteKey": "char_knight",
+      "innateAbility": {
+        "id": "ab_def_boost",
+        "name": "鉄壁",
+        "description": "防御力+25%",
+        "type": "stat_buff",
+        "stat": "def",
+        "value": 0.25,
+        "iconKey": "icon_ab_def"
+      }
+    },
+    {
+      "id": "char_thief",
+      "name": "盗賊",
+      "rarity": "R",
+      "element": "none",
+      "hp": 80,
+      "atk": 38,
+      "def": 12,
+      "spd": 22,
+      "spriteKey": "char_thief",
+      "innateAbility": {
+        "id": "ab_spd_boost",
+        "name": "疾風",
+        "description": "速度+20%",
+        "type": "stat_buff",
+        "stat": "spd",
+        "value": 0.2,
+        "iconKey": "icon_ab_spd"
+      }
+    },
+    {
+      "id": "char_fire_mage",
+      "name": "炎術師",
+      "rarity": "R",
+      "element": "fire",
+      "hp": 70,
+      "atk": 50,
+      "def": 8,
+      "spd": 15,
+      "spriteKey": "char_fire_mage",
+      "innateAbility": {
+        "id": "ab_atk_boost_s",
+        "name": "魔力増幅",
+        "description": "攻撃力+15%",
+        "type": "stat_buff",
+        "stat": "atk",
+        "value": 0.15,
+        "iconKey": "icon_ab_atk"
+      }
+    },
+    {
+      "id": "char_water_knight",
+      "name": "海騎士",
+      "rarity": "R",
+      "element": "water",
+      "hp": 100,
+      "atk": 35,
+      "def": 20,
+      "spd": 12,
+      "spriteKey": "char_water_knight",
+      "innateAbility": {
+        "id": "ab_hp_boost_s",
+        "name": "生命力",
+        "description": "最大HP+15%",
+        "type": "stat_buff",
+        "stat": "hp",
+        "value": 0.15,
+        "iconKey": "icon_ab_hp"
+      }
+    },
+    {
+      "id": "char_wood_druid",
+      "name": "森のドルイド",
+      "rarity": "SR",
+      "element": "wood",
+      "hp": 95,
+      "atk": 40,
+      "def": 15,
+      "spd": 16,
+      "spriteKey": "char_wood_druid",
+      "innateAbility": {
+        "id": "ab_heal_boost_s",
+        "name": "自然の恵み",
+        "description": "回復量+20%",
+        "type": "heal_boost",
+        "value": 0.2,
+        "iconKey": "icon_ab_heal"
+      }
+    },
+    {
+      "id": "char_light_angel",
+      "name": "天使",
+      "rarity": "SSR",
+      "element": "light",
+      "hp": 100,
+      "atk": 48,
+      "def": 20,
+      "spd": 18,
+      "spriteKey": "char_light_angel",
+      "innateAbility": {
+        "id": "ab_light_boost",
+        "name": "神聖なる光",
+        "description": "光属性ダメージ+30%",
+        "type": "element_boost",
+        "element": "light",
+        "value": 0.3,
+        "iconKey": "icon_ab_light"
+      }
+    },
+    {
+      "id": "char_dark_reaper",
+      "name": "死神",
+      "rarity": "SSR",
+      "element": "dark",
+      "hp": 85,
+      "atk": 58,
+      "def": 12,
+      "spd": 20,
+      "spriteKey": "char_dark_reaper",
+      "innateAbility": {
+        "id": "ab_dark_boost",
+        "name": "死の支配",
+        "description": "闇属性ダメージ+30%",
+        "type": "element_boost",
+        "element": "dark",
+        "value": 0.3,
+        "iconKey": "icon_ab_dark"
+      }
+    }
+  ]
+}

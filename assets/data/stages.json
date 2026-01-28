@@ -1,0 +1,85 @@
+{
+  "stages": [
+    {
+      "stageNumber": 1,
+      "name": "草原",
+      "hpMin": 30, "hpMax": 50,
+      "atkMin": 10, "atkMax": 18,
+      "defMin": 5, "defMax": 10,
+      "enemyCountMin": 3, "enemyCountMax": 5,
+      "baseSP": 3,
+      "backgroundKey": "bg_grassland"
+    },
+    {
+      "stageNumber": 2,
+      "name": "森林",
+      "hpMin": 40, "hpMax": 70,
+      "atkMin": 15, "atkMax": 25,
+      "defMin": 8, "defMax": 15,
+      "enemyCountMin": 4, "enemyCountMax": 5,
+      "baseSP": 3,
+      "backgroundKey": "bg_forest"
+    },
+    {
+      "stageNumber": 3,
+      "name": "洞窟",
+      "hpMin": 55, "hpMax": 95,
+      "atkMin": 20, "atkMax": 32,
+      "defMin": 10, "defMax": 20,
+      "enemyCountMin": 5, "enemyCountMax": 5,
+      "baseSP": 3,
+      "backgroundKey": "bg_cave"
+    },
+    {
+      "stageNumber": 4,
+      "name": "廃墟",
+      "hpMin": 75, "hpMax": 125,
+      "atkMin": 26, "atkMax": 40,
+      "defMin": 13, "defMax": 25,
+      "enemyCountMin": 5, "enemyCountMax": 5,
+      "baseSP": 3,
+      "backgroundKey": "bg_ruins"
+    },
+    {
+      "stageNumber": 5,
+      "name": "火山",
+      "hpMin": 100, "hpMax": 165,
+      "atkMin": 33, "atkMax": 50,
+      "defMin": 17, "defMax": 32,
+      "enemyCountMin": 5, "enemyCountMax": 5,
+      "baseSP": 3,
+      "backgroundKey": "bg_volcano"
+    },
+    {
+      "stageNumber": 6,
+      "name": "氷原",
+      "hpMin": 130, "hpMax": 215,
+      "atkMin": 42, "atkMax": 62,
+      "defMin": 22, "defMax": 40,
+      "enemyCountMin": 5, "enemyCountMax": 5,
+      "baseSP": 3,
+      "backgroundKey": "bg_snowfield"
+    },
+    {
+      "stageNumber": 7,
+      "name": "魔城",
+      "hpMin": 170, "hpMax": 280,
+      "atkMin": 52, "atkMax": 78,
+      "defMin": 28, "defMax": 50,
+      "enemyCountMin": 5, "enemyCountMax": 5,
+      "baseSP": 3,
+      "backgroundKey": "bg_castle"
+    },
+    {
+      "stageNumber": 8,
+      "name": "魔王の間",
+      "hpMin": 300, "hpMax": 500,
+      "atkMin": 70, "atkMax": 110,
+      "defMin": 40, "defMax": 70,
+      "enemyCountMin": 5, "enemyCountMax": 5,
+      "baseSP": 0,
+      "backgroundKey": "bg_throne",
+      "isBoss": true
+    }
+  ]
+}
